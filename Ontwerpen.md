@@ -11,3 +11,5 @@ Een sitemap is een soort kaart die laat zien hoe een website is opgebouwd. Het i
 _Sitemap_
 
 ## Ontwerpen overview page
+
+[Bekijk hier](https://www.figma.com/file/bbTDxKkMbrvHBXNqf05dZa/Oba-pages?type=design&node-id=0%3A1&mode=design&t=tVLDltQydny7BT4R-1) het design van de 2 pagina's. Ik heb gekozen voor een clean look, waar duidelijke info en knoppen te zien zijn.

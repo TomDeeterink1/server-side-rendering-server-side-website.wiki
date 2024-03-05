@@ -1,8 +1,16 @@
 # Analyse fase
 ## De opdracht
 
-## De-Briefing
+Opdrachtomschrijving:
+OBA willen een overzichtelijke persoonlijke omgeving creëren voor de bibliotheeksleden. Dit moet een account (profiel) pagina zijn waar de gebruiker zijn profiel kan ziet, zijn preferenties en abbonnement kan beheren, favoriten opslaan, boeken kan zoeken en zoekopdrachten opslaan, de overzicht van de geleende broeken (met de teruggeving termijn erbij). Daarbij kan de gebruiker ook (als er sprake van is) zijn account linken aan de familiepagina, waarbij hij de account van alle gezinsleden (persoonlijke informatie, favoriten en geleende boeken) ook kan bekijken.
 
+
+te laat ingeleverde artikelen, inspiratie 
+als je bent ingelogd kan je lijsten bijhouden account beheren hoe we op logische manier de structuur kunnen geven. Wat voor reserveringen lijsten er zijn, 
+controle over eigen data, klantinzicht, nieuwe toepassingen. controle over eigen data, data aanpassen.
+
+## De-Briefing
+https://docs.google.com/document/d/113C6I_fCrS5Vt2whuVcnBmZh7xV5hFLcrwEBGxhp6og/edit?usp=sharing
 ## Criteria
 *Definitions of done*
 

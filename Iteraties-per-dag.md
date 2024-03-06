@@ -15,5 +15,12 @@ Ook ben ik vandaag begonnen aan het ontwerpen van mijn pagina in Figma.
 * Ik heb een mobile design gemaakt voor de opdracht [Bekijk hier](https://www.figma.com/file/bbTDxKkMbrvHBXNqf05dZa/Oba-pages?type=design&node-id=0%3A1&mode=design&t=naHIkEb7sclwNseA-1)
 * Ik heb verder gewerkt aan de wiki en documentatie.
 
+## Dag 2: 5-3-2024
+**Belangrijke punten die ik vandaag gedaan heb** 
+* Vandaag heb ik gewerkt aan het opbouwen van de `server.js`.
+* Ik heb vandaag ook mijn mappen structuur gemaakt.
+* Ook ben ik bezig geweest met het team om een database te maken.
+
+
 
 

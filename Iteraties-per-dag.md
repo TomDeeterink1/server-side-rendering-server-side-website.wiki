@@ -21,6 +21,48 @@ Ook ben ik vandaag begonnen aan het ontwerpen van mijn pagina in Figma.
 * Ik heb vandaag ook mijn mappen structuur gemaakt.
 * Ook ben ik bezig geweest met het team om een database te maken.
 
+## Dag 4: 7-3-2024
+**Belangrijke punten die ik vandaag gedaan heb** 
+* vandaag heb ik grote stappen gemaakt in het bouwen van de pagina, ik heb de basis van de overview page gemaakt. Dit bestaat uit 3 carousels, die met buttons bedient kunnen worden. Ook heb ik hier een ejs functie gebruikt om json data te filteren:
+```ejs
+ <div class="carousel">
+        <% data.forEach(book => { %>
+            <% if(book.item_type == "book") { %>
+                <div class="card" >
+                    <div class="upper-card">
+                        <img src="https://fdnd-agency.directus.app/assets/<%= book.afbeelding %>" alt="">
+                    </div>
+                    <div class="lower-card">
+                        <a href= "/detail/<%= book.id %>"> <%= book.title %></a>
+                    </div>
+                </div>  
+                <% } %>
+                <% }) %> 
+    </div>
+```
+
+* Ik heb de pagina's linkbaar gemaakt, waardoor elk item een eigen detail page heeft:
+```js
+// Maak een GET route voor een detailpagina met een request parameter id
+app.get('/detail/:id', function (request, response) {
+    // Gebruik de request parameter id en haal de juiste persoon uit de WHOIS API op
+    fetchJson('https://fdnd-agency.directus.app/items/oba_item' + request.params.id).then((apiData) => {
+      // Render detail.ejs uit de views map en geef de opgehaalde data mee als variable, genaamd person
+      response.render('detail', {detail: apiData.data } )
+    })
+  })
+
+app.get('/detail/:id', function (request, response) {
+    response.render(303, '/detail/' + request.params.id)
+  })
+
+
+```
+
+```ejs
+<a href= "/detail/<%= book.id %>"> <%= book.title %></a>
+
+```
 
 
 

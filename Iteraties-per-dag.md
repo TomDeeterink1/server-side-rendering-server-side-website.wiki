@@ -108,4 +108,17 @@ Verder heb ik gewerkt aan de carousel op de detail page, helaas is deze nog niet
 
 ```
 
+## Dag 6/7: 14-3-2024
+**Belangrijke punten die ik vandaag gedaan heb** 
+Vandaag hebben wij een sprint review met de opdracht gever gehad, hier kwamen de volgende punten uit:
+* Graag de carousel button met icons bepalen in plaats van next en previeus.
+* Graag een overview maken voor verschillende familieleden.
+* De zoekbalk graag los in de header, zodat hij goed bereikbaar is.
+* Fonts aanpassen naar het juiste font van OBA
+* Site flow veranderen naar nader besproken model.
+
+
+Ook heb ik hier op een nieuwe sitemap gemaakt, die moet helpen bij de volgende sprint:
+
+<img width="1035" alt="sitemap new" src="https://github.com/TomDeeterink1/server-side-rendering-server-side-website/assets/144009665/0e3e39d5-31a7-4f03-abb2-61ab65ec2f0f">
 

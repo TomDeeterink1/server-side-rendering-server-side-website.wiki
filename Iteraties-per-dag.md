@@ -63,6 +63,49 @@ app.get('/detail/:id', function (request, response) {
 <a href= "/detail/<%= book.id %>"> <%= book.title %></a>
 
 ```
+## Dag 5: 11-3-2024
+**Belangrijke punten die ik vandaag gedaan heb** 
+* Refactored code, dit heb ik toegepast op mijn volledige project. Zo ziet de code er een stuk cleaner uit, en zorg ik voor een structuur.
+Hier heb ik 10-30 lines code mee gered.
 
+* Ik heb mijn server code veranderd voor de detailpagina, waardoor de data goed doorkomt.
+```js
+app.get('/detail/:id', function (request, response) {
+    // Gebruik de request parameter id en haal de juiste persoon uit de WHOIS API op
+    fetchJson(`https://fdnd-agency.directus.app/items/oba_item/${request.params.id}`).then((items) => {
+    response.render('detail', { items: items.data} );
+})
+
+```
+
+Verder heb ik gewerkt aan de carousel op de detail page, helaas is deze nog niet helemaal goed werkend.
+```ejs
+    <section id="carousel-detail" class="carousel--component">
+        <h2>Boeken</h2>
+        <% if (items && items.length) { %>
+            <div class="carousel">
+                <% items.forEach(item => { %>
+                    <% if (item.item_type === "book") { %>
+                        <div class="card">
+                            <div class="upper-card">
+                                <img src="https://fdnd-agency.directus.app/assets/<%= item.afbeelding %>" alt="">
+                            </div>
+                            <div class="lower-card">
+                                <a href="/detail/<%= item.id %>"><%= item.title %></a>
+                            </div>
+                        </div>
+                    <% } %>
+                <% }) %>
+            </div>
+        <% } else { %>
+            <p>No items found.</p>
+        <% } %>
+        <div class="carousel--buttons">
+            <button class="next">previous</button>
+            <button class="previous">next</button>
+        </div>
+    </section>
+
+```
 
 
